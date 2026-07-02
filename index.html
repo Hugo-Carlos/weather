@@ -108,18 +108,18 @@ body{
     <div class="card">
         <div class="search">
             <input type="text" placeholder="insira o nome da cidade" spellcheck="false">
-            <button><img src="images/search.png" alt=""></button>
+            <button><img src="search.png" alt=""></button>
         </div>
         <div class="error">
             <p>Nome de cidade inválido</p>
         </div>
         <div class="weather">
-            <img src="images/rain.png" class="weather-icon">
+            <img src="rain.png" class="weather-icon">
             <h1 class="temp">22°c</h1>
             <h1 class="city">Luanda</h1>
             <div class="details">
                 <div class="col">
-                    <img src="images/humidity.png" alt="">
+                    <img src="humidity.png" alt="">
                     <div>
                         <p class="humidity">50%</p>
                         <p>Humidade</p>
@@ -128,7 +128,7 @@ body{
             </div>
             <div class="details">
                 <div class="col">
-                    <img src="images/wind.png" alt="">
+                    <img src="wind.png" alt="">
                     <div>
                         <p class="wind">15 km/h</p>
                         <p>Velocidade do Vento</p>
@@ -162,19 +162,19 @@ body{
             document.querySelector(".wind").innerHTML = data.wind.speed + " km/h";
 
             if(data.weather[0].main == "Clouds"){
-                weatherIcon.src = "images/clouds.png";
+                weatherIcon.src = "clouds.png";
             }
             else if(data.weather[0].main == "Clear"){
-                weatherIcon.src = "images/clear.png";
+                weatherIcon.src = "clear.png";
             }
             else if(data.weather[0].main == "Rain"){
-                weatherIcon.src = "images/rain.png";
+                weatherIcon.src = "rain.png";
             }
             else if(data.weather[0].main == "Drizzle"){
-                weatherIcon.src = "images/drizzle.png";
+                weatherIcon.src = "drizzle.png";
             }
             else if(data.weather[0].main == "Mist"){
-                weatherIcon.src = "images/mist.png";
+                weatherIcon.src = "mist.png";
             }
 
             document.querySelector(".weather").style.display = "block";
